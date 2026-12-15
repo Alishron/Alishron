@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2ff7,100:ff2e97&height=230&section=header&text=Alish%20Sahdev&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20ML%20Engineer%20%E2%80%A2%20Sr.%20AI%20Engineer%20%40%20Tech%20Mahindra&descSize=18&descAlignY=58&animation=twinkling" alt="Alish Sahdev" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2ff7,100:ff2e97&height=230&section=header&text=Alish%20Sahdev&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20Sr.%20AI%20Engineer%20%40%20Tech%20Mahindra&descSize=18&descAlignY=58&animation=twinkling" alt="Alish Sahdev" width="100%"/>
 </p>
 
 <p align="center">
